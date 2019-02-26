@@ -1,5 +1,3 @@
-Welcome to the CoalaMC wiki!
-
 ##### 목차
 [설치](#설치)  
 [마인크래프트](#마인크래프트)  
@@ -7,6 +5,7 @@ Welcome to the CoalaMC wiki!
 
 
 ## 설치
+CoalaMC 다운로드 링크 : [https://github.com/coalasw/CoalaMC/releases](https://github.com/coalasw/CoalaMC/releases)
 
 ## 마인크래프트
 
