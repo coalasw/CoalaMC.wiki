@@ -1,6 +1,6 @@
 ##### 목차
-[다운로드](#다운로드)  
-[설치](#설치)  
+1. [다운로드](#다운로드)  
+2. [설치](#설치)  
 
 ## 다운로드
 CoalaMC 다운로드 링크 : [https://github.com/coalasw/CoalaMC/releases](https://github.com/coalasw/CoalaMC/releases)  
