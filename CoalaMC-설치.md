@@ -8,6 +8,9 @@ CoalaMC 다운로드 링크 : [https://github.com/coalasw/CoalaMC/releases](http
 ![CoalaMCDownload](https://user-images.githubusercontent.com/26227170/53414392-01786300-3a12-11e9-96ae-aff1cb61ec34.PNG) 
 
 ## 설치
+![i0](https://user-images.githubusercontent.com/26227170/53416521-068be100-3a17-11e9-92c9-e216bbbd90f7.png)  
+다운로드 받은 파일을 실행합니다.
+  
 ![i1](https://user-images.githubusercontent.com/26227170/53415924-c2e4a780-3a15-11e9-8775-4e323a8d148f.PNG)  
   
 ![i2](https://user-images.githubusercontent.com/26227170/53415925-c2e4a780-3a15-11e9-8e05-0a8f20199a46.PNG)  
