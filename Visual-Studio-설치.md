@@ -10,3 +10,9 @@ Visual Studio 2017 다운로드 링크 : [https://visualstudio.microsoft.com/ko/
 ![vs2](https://user-images.githubusercontent.com/26227170/53417142-456e6680-3a18-11e9-9aac-cbd0cba9ee5a.PNG)   
 
 ## 설치
+![vsi1](https://user-images.githubusercontent.com/26227170/53463365-05e06280-3a8a-11e9-8d8c-79467c912e96.png)  
+인스톨러가 실행되면 'C++를 사용한 데스크톱 개발' 항목을 체크한 뒤 설치를 진행합니다.
+  
+![vsi2](https://user-images.githubusercontent.com/26227170/53463366-0678f900-3a8a-11e9-8967-878cd515689e.png)  
+설치가 완료될 때까지 대기합니다.
+  
